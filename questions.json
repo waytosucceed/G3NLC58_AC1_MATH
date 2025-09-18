@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "Round to the nearest dollar.<br><img width='30%' src='./question/1.png'>",
+    "options": ["$12", "$10", "$11", "$13"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "Estimate the total amount.<br><img width='50%' src='./question/2.png'>",
+    "options": ["$14", "$15", "$16", "$13"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q3",
+    "question": "Matt buys both. What is the total money paid by Matt?<br><img width='35%' src='./question/3.png'>",
+    "options": ["$11", "$10", "$9", "$8"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What will be the total cost of the following items?<br><img width='35%' src='./question/4.png'>",
+    "options": ["$16", "$19", "$17", "$18"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "How much change will you get after purchasing an item worth $40 and paying with a $50 note?<br><img width='35%' src='./question/5.png'>",
+    "options": ["$30", "$25", "$20", "$10"],
+    "correct": 3
+  }
+]
